@@ -1,3 +1,124 @@
 <resources>
-    <string name="app_name">Daily Tips</string>
+    <string name="app_name">30 Days of Wellness</string>
+    <string name="day">Day</string>
+
+    <string name="tip1_title">Tidy up your personal space</string>
+    <string name="tip1_short_description">By throwing out unnecessary things, it is a subconscious way of clearing your mind too.</string>
+    <string name="tip1_long_description">Whether it\'s your work cubicle or a cozy spot in your home, it helps to create an organized area that is your own personal zone to seek comfort in. The act of de-cluttering your space can be liberating. By throwing out unnecessary things, it is a subconscious way of clearing your mind too.</string>
+
+    <string name="tip2_title">List your future goals</string>
+    <string name="tip2_short_description">"Setting goals is the first step in turning the invisible into the visible." - Tony Robbins</string>
+    <string name="tip2_long_description">Writing down your goals is essential to cultivate a positive mindset. It helps clarify what you truly want and motivates you to take action. Then, every time you achieve a goal, celebrate! Having a list will let you see how far you have come and how far you have to go.</string>
+
+    <string name="tip3_title">Write down 12 things you are really grateful for</string>
+    <string name="tip3_short_description">Whenever you need a little pick-me-up, take out your list and it will be a great reminder.</string>
+    <string name="tip3_long_description">It\'s all too easy to be caught up in everyday responsibilities that we sometimes forget to see the bigger picture or to appreciate the value of things. Putting it down to paper helps and you can keep it with you too.</string>
+
+    <string name="tip4_title">Get moving</string>
+    <string name="tip4_short_description">Moving your body in different ways than just walking can be energizing as it is a mindful effort.</string>
+    <string name="tip4_long_description">Moving your body in different ways than just walking can be energizing as it is a mindful effort. Even stretching can invigorate you in less time than a cup of coffee. If you\'re up for it, do an aerobic workout or go for a long run or bike ride to really get those feel-good juices flowing.</string>
+
+    <string name="tip5_title">Meditate</string>
+    <string name="tip5_short_description">Meditation is about finding a calm, peaceful place, sitting in a comfortable position, and letting go.</string>
+    <string name="tip5_long_description">Meditation is about finding a calm, peaceful place, sitting in a comfortable position, and letting go. You can close your eyes or keep them open and watch the world go by. Just by being still, listening to your breath, and being aware of the present moment, you\'ll be surprised how easily time can fly by.</string>
+
+    <string name="tip6_title">Watch the sunrise</string>
+    <string name="tip6_short_description">Sunrise is the beginning of a new day.</string>
+    <string name="tip6_long_description">Sunrise is the beginning of a new day. It is a basic human instinct to be drawn to the light. Watching the first rays of light spreading over the darkness will awaken deep sensations. Besides, getting up to watch the sunrise also means you have an early start to be energized and ready to be productive.</string>
+
+    <string name="tip7_title">Volunteer in your community or help others</string>
+    <string name="tip7_short_description">Volunteering is about helping others without expecting anything in return.</string>
+    <string name="tip7_long_description">Volunteering is about helping others without expecting anything in return. But beyond that, doing good for others is great for building your self-confidence, self-esteem, and life satisfaction. Also, it can be valuable for your personal growth and career. It gives you a chance to foster relationships with like-minded, inspiring people. </string>
+
+    <string name="tip8_title">Keep a journal</string>
+    <string name="tip8_short_description">A journal is a safe place for you to process your memories and thoughts without fear of judgment.</string>
+    <string name="tip8_long_description">A journal is a safe place for you to process your memories and thoughts without fear of judgment. Writing down your thoughts frees up your mind for clearer thinking. If you are feeling fancy, experiment with different lettering, ink, stickers, or anything that makes that journal individual to you!</string>
+
+    <string name="tip9_title">Listen to your favorite music</string>
+    <string name="tip9_short_description">"Music gives a soul to the universe, wings to the mind, flight to the imagination and life to everything." - Plato</string>
+    <string name="tip9_long_description">Create a playlist of all your favorite tunes, and let it keep you company for the rest of the day. Scientists say that all it takes is 15 minutes of listening to music you like for your brain to release enough dopamine to get a natural high!</string>
+
+    <string name="tip10_title">Prepare a healthy breakfast</string>
+    <string name="tip10_short_description">Start the day by nourishing your body well.</string>
+    <string name="tip10_long_description">Instead of grabbing a coffee on the way to work, start the day by nourishing your body well. Having nutritious food in the morning is a basic and natural way that will keep you energized throughout the day and ready to take on anything.</string>
+
+    <string name="tip11_title">Set your financial goals</string>
+    <string name="tip11_short_description">It is always useful to manage your expenses wisely.</string>
+    <string name="tip11_long_description">Though money cannot buy happiness, it is always useful to manage your expenses wisely. It is a good way to be mindful of short and long-term achievable milestones. Don\'t stress over the numbers though, it\'s the process itself that is important.</string>
+
+    <string name="tip12_title">Go offline for a day</string>
+    <string name="tip12_short_description">Taking a break from the screen will give you some much-needed rest for your eyes and mind.</string>
+    <string name="tip12_long_description">Disconnect from social media, put your device away and stretch yourself. Give yourself time to recover healthy postures and reconnect with yourself and the rest of the world around you.</string>
+
+    <string name="tip13_title">Pay someone a compliment</string>
+    <string name="tip13_short_description">Make someone\'s day by paying them a genuine compliment coming from the kindness of your heart.</string>
+    <string name="tip13_long_description">When you give thoughtful praise to another person, that positivity rubs off on you also. Having kind and positive thoughts about others helps us to see the good in ourselves.</string>
+
+    <string name="tip14_title">Do some recycling</string>
+    <string name="tip14_short_description">Recycling helps you to feel connected with Mother Earth.</string>
+    <string name="tip14_long_description">Recycling can be a calming exercise for your brain as it taps into your mindfulness when you organize and deliver items to the right places. Feel proud of yourself for making Earth a better place.</string>
+
+    <string name="tip15_title">Get creative</string>
+    <string name="tip15_short_description">"Art washes away from the soul the dust of everyday life." - Pablo Picasso</string>
+    <string name="tip15_long_description">Art is an outlet for our thoughts and emotions, many of which we are often unaware of. You can choose any theme or any medium — that\'s the beauty of art. It doesn\'t have to be just drawing or painting, you can express yourself through music, poetry, photography, or even dance — your imagination is the limit!</string>
+
+    <string name="tip16_title">Call someone you love</string>
+    <string name="tip16_short_description">It can be family, friends, or just about anyone who is dear to you.</string>
+    <string name="tip16_long_description">Humans need socializing, and it\'s important to feel connected in this world. It does wonders for your soul to have someone to listen to and understand. Just a simple call would turn it into such a special day for both of you. If you are in a relationship, do something special for your partner.</string>
+
+    <string name="tip17_title">Play a game</string>
+    <string name="tip17_short_description">Games are equally important for children and adults and are great for bonding with everyone.</string>
+    <string name="tip17_long_description">Playing board games, puzzles, and brain-teasers are all excellent ways to tap into the creative parts of your mind. They can bring out superpowers in you when you need to rely on your imagination and intuition to solve exciting puzzles.</string>
+
+    <string name="tip18_title">Practice yoga</string>
+    <string name="tip18_short_description">Yoga is a gentle exercise that has powerful benefits for your body, mind, and soul.</string>
+    <string name="tip18_long_description">Practicing the postures, breathing exercises, and meditation gives you discipline and a whole new awareness of yourself. What\'s more, you get a great body from it!</string>
+
+    <string name="tip19_title">Switch up your morning routine</string>
+    <string name="tip19_short_description">Trying something new will make you even more mindful, open-minded, and adaptive to change.</string>
+    <string name="tip19_long_description">It can be something as simple as smiling at yourself in the mirror when you wake up, brushing your teeth with a different hand, or drinking a warm glass of water instead of coffee in the morning.</string>
+
+    <string name="tip20_title">Just breathe</string>
+    <string name="tip20_short_description">Breathing is such a basic necessity that we sometimes don\'t realize how important it can be.</string>
+    <string name="tip20_long_description">Find a comfortable position, relax, and tune into your breath. All you have to do is just focus on the inhale and exhale and be aware of any sensations you feel. Do this for a few minutes, and you will feel like a brand-new person.</string>
+
+    <string name="tip21_title">Cook a fancy and healthy meal for someone</string>
+    <string name="tip21_short_description">You get to learn new recipes and techniques or perfect your signature dish.</string>
+    <string name="tip21_long_description">When you need to cook for someone, you need to be mindful of what they really like. When they know you took the time and effort to make a meal for them, it\'s always more special and memorable for everyone.</string>
+
+    <string name="tip22_title">Read a book</string>
+    <string name="tip22_short_description">Whether it\'s fiction or non-fiction, books can transport you into another world or the mind of another person.</string>
+    <string name="tip22_long_description">It takes a conscious effort to read a book. Your focus and concentration are activated simply by picking up something to read.</string>
+
+    <string name="tip23_title">Share an uplifting message with someone</string>
+    <string name="tip23_short_description">Sometimes a word of encouragement at the right time can be life-changing.</string>
+    <string name="tip23_long_description">Everyone faces challenges, and we all need a little push to keep going. Spreading positive vibes to others will in turn be motivating to yourself. You never know when one kind word from you could make a difference someday.</string>
+
+    <string name="tip24_title">Go to bed an hour earlier</string>
+    <string name="tip24_short_description">Getting quality, restful sleep gives our body and mind a much-needed recharge after a full day.</string>
+    <string name="tip24_long_description"> With our busy lifestyles, many of us tend to be occupied right up until bedtime. A great way to start is to go to bed an hour earlier. This will give you time to relax and prepare for a proper rest.</string>
+
+    <string name="tip25_title">Learn something new</string>
+    <string name="tip25_short_description">"The beautiful thing about learning is that no one can take it away from you." - BB King</string>
+    <string name="tip25_long_description">Did you know that picking up new facts, skills, or languages keeps you young and healthy? Just like how exercise keeps your body fit, learning is the best workout for your brain. It is a fun and challenging process, and the reward is a sense of achievement only you can claim.</string>
+
+    <string name="tip26_title">Decorate a space</string>
+    <string name="tip26_short_description">A fresh look will give you a fresh mind.</string>
+    <string name="tip26_long_description">Everyone grows and changes over time. A fresh look will give you a fresh mind, especially if it\'s a space you use often. It will excite you whenever you use that space, and you can take pride in what you have done.</string>
+
+    <string name="tip27_title">Take a walk outdoors</string>
+    <string name="tip27_short_description">Take a stroll in the local park or better still, go on a hike.</string>
+    <string name="tip27_long_description">The Japanese coined the term \'forest bathing\' as they have known that spending mindful time in nature is great for the body and soul. Take a stroll in the local park or better still, go on a hike. It would be a superb way to get both your heart and brain pumped with feel-good chemicals.</string>
+
+    <string name="tip28_title">Soak in a long, hot bath</string>
+    <string name="tip28_short_description">Set the mood by infusing your bath with aromatic oils or your favorite scent.</string>
+    <string name="tip28_long_description">Submerging yourself in a warm bath helps improve blood flow, boosts your immune system, soothes aching muscles, and ultimately washes away all negativity. Besides, it\'s also great for your skin!</string>
+
+    <string name="tip29_title">Meet a friend for a cup of coffee or tea</string>
+    <string name="tip29_short_description">Setting time aside for someone you care about and giving them all your attention makes them feel valuable in our lives.</string>
+    <string name="tip29_long_description">Coffee, tea, cake, ice cream - dealer\'s choice! The important thing is connecting with someone who means a lot to you. A cozy place helps everyone let down their hair and relax.</string>
+
+    <string name="tip30_title">Treat yourself</string>
+    <string name="tip30_short_description">At the end of any day, you should show yourself compassion and reward yourself just for getting through the day.</string>
+    <string name="tip30_long_description">Read some affirmations for self-love. If you do this repeatedly, they will become your life mantra. Watch your favorite movie, have some ice cream, stay home in your pajamas, or just anything you don\'t do often. That makes it even more special.</string>
 </resources>

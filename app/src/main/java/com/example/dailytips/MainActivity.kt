@@ -1,5 +1,6 @@
 package com.example.dailytips
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -22,7 +23,9 @@ class MainActivity : AppCompatActivity() {
                 image = resources.getIdentifier("tip${i + 1}_image", "drawable", packageName),
             )
         }
-        val adapter = TipAdapter(tipsList) { }
+        val adapter = TipAdapter(tipsList) { tip ->
+            showDetails(tip)
+        }
 
         val recyclerView = findViewById<RecyclerView>(R.id.recyclerView)
         recyclerView.adapter = adapter
@@ -32,5 +35,15 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+    }
+
+    private fun showDetails(tip: Tip) {
+        val intent = Intent(this, DetailsActivity::class.java).apply {
+            putExtra("com.example.dailytips.Day", tip.day)
+            putExtra("com.example.dailytips.Title", tip.title)
+            putExtra("com.example.dailytips.LongDescription", tip.longDescription)
+            putExtra("com.example.dailytips.Image", tip.image)
+        }
+        startActivity(intent)
     }
 }
